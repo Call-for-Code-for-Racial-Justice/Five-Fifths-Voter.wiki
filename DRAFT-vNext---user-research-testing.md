@@ -16,4 +16,71 @@ If all goes well you should see a screen where you can create your own team or y
 
 > ![image](https://user-images.githubusercontent.com/7536103/167317207-69e149f5-d4d2-415d-a351-b66febdc3116.png)
 
+The sample team contains sample election information from the Google civic API. Feel free to interact with it but just remember that none of the data is real. 
 
+### Create your own team
+
+> ![image](https://user-images.githubusercontent.com/7536103/167326054-49987c0b-44be-4965-bf08-f59e9aa81f76.png)
+
+
+You can name your team anything and give any description. The **path** does have to be unique so if you get an error when you click **Create** try changing the path.
+
+#### Badges
+
+> ![image](https://user-images.githubusercontent.com/7536103/167326351-4a4d32a0-3641-40e4-bc3e-0a0ec529e2a9.png)
+
+Once you create your team you will land on the badge page and hopefully you will see that you have already earned some badges.
+
+We are definitely interested in ideas for badges. If you have an idea [open and issue](https://github.com/Call-for-Code-for-Racial-Justice/Five-Fifths-Voter/issues/new/choose) and select the "vNext - Badge idea"
+
+### Team status
+
+> ![image](https://user-images.githubusercontent.com/7536103/167327699-b87f4303-49b0-44c4-bfe0-a6ebec366bcd.png)
+
+
+Looks impressive right! You team is doing awesome! Oh. Never mind. Its all fake data. We do not know what to show for team status but we probably want to show something. Have ideas here? You can [open an issue](https://github.com/Call-for-Code-for-Racial-Justice/Five-Fifths-Voter/issues/new/choose) and select the blank template at the bottom and describe your idea. Also, please add the "vNext" label to your issue.
+
+### Elections
+
+This is heart of it all. But your team election page is probably blank. Start by clicking "Add election"
+
+
+> ![image](https://user-images.githubusercontent.com/7536103/167328022-b21a9119-1133-49f8-aec7-3def7b3ed0b9.png)
+
+If you are lucky, Google civic API know something about your election and you can pick that from the list. If you are unlucky, then start by downloading your sample ballot from your state elections office. That's what I did.
+
+> ![image](https://user-images.githubusercontent.com/7536103/167328417-496c505d-2d7d-472c-947b-813753a14b51.png)
+
+Once you have an election added you will see it on your page.
+
+> ![image](https://user-images.githubusercontent.com/7536103/167328696-886291d6-17dd-41c7-bfa9-8ae818db5704.png)
+
+If you added an election from the Google list, you can try to import more information using the import button. If you created your own election, just select it and add your own information.
+
+> ![image](https://user-images.githubusercontent.com/7536103/167328809-e35cf937-cfb6-42fc-9de9-0c64fb15f7e5.png)
+
+Click "Add contest" to get started.
+
+> ![image](https://user-images.githubusercontent.com/7536103/167329432-49e8627a-e56a-4731-b9e6-135f30255f84.png)
+
+I used my sample ballot and google to fill in as much information as I could.
+
+Add all the contests and candidates that you want to your team.
+
+### Manage team
+
+> ![image](https://user-images.githubusercontent.com/7536103/167329847-9b69b593-7c6e-41bf-8eaa-e9cc7f23b3b5.png)
+
+
+Invite people to your team with their email address. You can set hem as a regular user, or an editor (so they can edit election details), or as an admin (so they can edit and also invite new people).
+
+### My list
+
+If you click on the "heart" icon on the election page you can find your selection on the My List tab.
+
+> ![image](https://user-images.githubusercontent.com/7536103/167330540-d8064d03-4ac8-4655-8237-814c45935589.png)
+
+
+### Let us know what you think
+
+You can post to the slack channel or use on the the vNext templates to [open and issue](https://github.com/Call-for-Code-for-Racial-Justice/Five-Fifths-Voter/issues/new/choose)
