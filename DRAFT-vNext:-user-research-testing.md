@@ -31,7 +31,7 @@ The sample team contains sample election information from the Google civic API. 
 
 You can name your team anything and give any description. The **path** does have to be unique so if you get an error when you click **Create** try changing the path.
 
-#### Badges
+### Badges
 
 > ![image](https://user-images.githubusercontent.com/7536103/167326351-4a4d32a0-3641-40e4-bc3e-0a0ec529e2a9.png)
 
@@ -90,3 +90,7 @@ If you click on the "heart" icon on the election page you can find your selectio
 ### Let us know what you think
 
 You can post to the slack channel or use on the the vNext templates to [open and issue](https://github.com/Call-for-Code-for-Racial-Justice/Five-Fifths-Voter/issues/new/choose)
+
+### Development
+
+The code for these new features is on the `vNext` branch. If you want to contribute code you will need to start a branch from `vNext`.
