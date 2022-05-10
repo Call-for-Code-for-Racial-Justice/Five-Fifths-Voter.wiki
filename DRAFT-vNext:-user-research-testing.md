@@ -2,6 +2,12 @@ Thank you for helping with the Five-Fifths-Voter **vNext**!
 
 For now the URL is not being published here. See the slack channel for the URL to the vNext preview site.
 
+### The Design
+
+Just a quick note on the design on the "Work Together" area. There is **NO DESIGN**! Its meant to be functional but it is definitely not beautiful. Try to focus on the function only. If you have a design idea you can [open and issue](https://github.com/Call-for-Code-for-Racial-Justice/Five-Fifths-Voter/issues/new/choose) and select the "vNext - Design idea". Sebastian will be looking at an overall design but help is welcome.
+
+### Check the "Work Together" tab
+
 Once on the site click the "Work Together" tab.
 
 > ![image](https://user-images.githubusercontent.com/7536103/167316829-c4a1c4e0-6058-4c2f-91ea-fd8d3515d0d8.png)
@@ -72,7 +78,7 @@ Add all the contests and candidates that you want to your team.
 > ![image](https://user-images.githubusercontent.com/7536103/167329847-9b69b593-7c6e-41bf-8eaa-e9cc7f23b3b5.png)
 
 
-Invite people to your team with their email address. You can set hem as a regular user, or an editor (so they can edit election details), or as an admin (so they can edit and also invite new people).
+Invite people to your team with their email address. You can set them as a regular user, or an editor (so they can edit election details), or as an admin (so they can edit and also invite new people).
 
 ### My list
 
