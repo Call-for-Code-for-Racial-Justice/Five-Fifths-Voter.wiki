@@ -73,6 +73,11 @@ I used my sample ballot and google to fill in as much information as I could.
 
 Add all the contests and candidates that you want to your team.
 
+Once you have a list of contests and candidates you can do your research and make notes with the tags feature. 
+> ![image](https://user-images.githubusercontent.com/7536103/168902633-ea0a8b65-fb3a-4bf1-8ed0-7c21e1d53db3.png)
+
+You tags  are **NOT** saved to the cloud. They are saved to your local browser only. No one can see your tags unles you share them with someone on your team.
+
 ### Manage team
 
 > ![image](https://user-images.githubusercontent.com/7536103/167329847-9b69b593-7c6e-41bf-8eaa-e9cc7f23b3b5.png)
@@ -84,8 +89,15 @@ Invite people to your team with their email address. You can set them as a regul
 
 If you click on the "heart" icon on the election page you can find your selection on the My List tab.
 
-> ![image](https://user-images.githubusercontent.com/7536103/167330540-d8064d03-4ac8-4655-8237-814c45935589.png)
+> ![image](https://user-images.githubusercontent.com/7536103/168901700-69c7a214-e18d-4a84-bf56-95b734a314cb.png)
 
+You selection in "My List" are **NOT** saved to the cloud. They are saved to your local browser only.
+
+You can generate a code to share your list & tags with someone on your team.
+
+> ![image](https://user-images.githubusercontent.com/7536103/168903247-63d01e1b-f498-44dd-98de-9b68675ef8ff.png)
+
+Copy the code and send it to anyone. The person with the code can just apply it to see your list & tags. In this case your list and tags **IS SAVED TO THE CLOUD** however your personal information is not saved. So in this case `L5Fxc` is the code used to share the list & tags but nothing we store in the cloud identifies `L5Fxc` as being your code.  
 
 ### Let us know what you think
 
